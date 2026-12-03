@@ -1,0 +1,5 @@
+﻿<Solution>
+  <Project Path="RelevantLobster.Core.csproj" />
+  <Project Path="RelevantLobster.Core.Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+</Solution>
